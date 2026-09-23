@@ -119,7 +119,8 @@ companion Obsidian plugin handles the other direction.
 
 ## License
 
-Licensed under the [Apache License 2.0](LICENSE).
+Copyright 2026 Mark Kostroun. Licensed under the [Apache License 2.0](LICENSE);
+see [NOTICE](NOTICE) for the attribution notice that derivative works must carry.
 
 Built from
 [mattermost-plugin-starter-template](https://github.com/mattermost/mattermost-plugin-starter-template),
