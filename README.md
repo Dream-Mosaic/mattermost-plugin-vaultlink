@@ -55,6 +55,8 @@ from the System Console.
 2. In Mattermost: **System Console → Plugin Management → Upload Plugin**.
 3. Enable the plugin, then configure it.
 
+What changed in each version is listed in [CHANGELOG.md](CHANGELOG.md).
+
 ## Configuration
 
 In **System Console → Plugins → Vaultlink**:
@@ -117,7 +119,8 @@ companion Obsidian plugin handles the other direction.
 
 ## License
 
-Licensed under the [Apache License 2.0](LICENSE).
+Copyright 2026 Mark Kostroun. Licensed under the [Apache License 2.0](LICENSE);
+see [NOTICE](NOTICE) for the attribution notice that derivative works must carry.
 
 Built from
 [mattermost-plugin-starter-template](https://github.com/mattermost/mattermost-plugin-starter-template),
